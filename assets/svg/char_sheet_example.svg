@@ -489,7 +489,7 @@
            x="23.529421"
            y="141.85782"
            id="tspan291"
-           style="stroke-width:0.264583">Statuses</tspan></tspan></text>
+           style="stroke-width:0.264583">Conditions</tspan></tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="M 124.09344,32.433216 V 171.38604"
@@ -943,7 +943,7 @@
            x="126.88068"
            y="140.70854"
            id="tspan459"
-           style="stroke-width:0.2">Properties</tspan></tspan></text>
+           style="stroke-width:0.2">Traits</tspan></tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:10.5833px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"

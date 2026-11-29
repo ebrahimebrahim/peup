@@ -31,8 +31,8 @@
       column-gutter: 0.9em,
       align: top,
       [
-        Additionally, you recently fell ill after eating the wrong kind of dungeon mushroom,
-        and this gave a property “Shroom Belly” that makes it harder to focus on magic,
+        Additionally, you recently fell ill after eating the wrong kind of dungeon mushroom.
+        Until you recover, you have a condition called “Shroom Belly” that makes it harder to focus on magic,
         granting $A = -1$ for magical actions.
         You roll $4$dF... and you get $+3$!
         $L = 6$, $A = -1$, $R = +3$, $D = 7$, and $8 >= 7$.
@@ -49,7 +49,7 @@
 
 #example[
   #example-label() The first session of a new #peupfudge campaign is about to start.
-  The GM tells the players, Kurt and Olivia, about the world, showing them a world map and a character sheet template with a few traits on it specific to this campaign.
+  The GM tells the players, Kurt and Olivia, about the world, showing them a world map and a character sheet template with a few campaign-specific fields.
   The GM has chosen the set of abilities to be represented in this campaign, and has also decided how to interpret the proficiency of levels for different abilities:
 
   #block(width: 100%, breakable: false)[
@@ -72,7 +72,7 @@
   According to this interpretation, attaining a Knowledge level that would be described as “decent” requires more time (and hence more XP)
   than attaining a Muscle level that would be described as “decent.”
 
-  The GM says that in this campaign players will first allocate their starting XP ($50$ each), then choose properties, then come up with a backstory that is congruent with their abilities and properties.
+  The GM says that in this campaign players will first allocate their starting XP ($50$ each), then choose traits, then come up with a backstory that is congruent with their abilities and traits.
   Kurt names his character Kotorikh, and Olivia names her character Obazana.
   For Kotorikh, Kurt allocates $19$ XP to Perception and $31$ XP to Knowledge.
   For Obazana, Olivia allocates $21$ XP to Muscle, $13$ XP to Charisma, $7$ XP to Perception, and $9$ XP to Knowledge.
@@ -82,7 +82,7 @@
 
   #xp-allocation-example()
 
-  Next, the GM hands the players a list of pre-made properties, and tells them that they can each choose one starting property for their characters.
+  Next, the GM hands the players a list of pre-made traits, and tells them that they can each choose one starting trait for their characters.
   Kurt chooses “talented observer” for Kotorikh, which grants a one-time bonus $+7$ starting XP towards Perception, so his Perception is still $4$, but with $11/16$ now allocated towards the next level.
   Olivia chooses “wealthy” for Obazana, guaranteeing that Obazana will start with a nice heap of rare jewels.
 
@@ -97,7 +97,7 @@
   Kotorikh hopes to uncover its mysteries and Obazana hopes to discover the powerful metal to make her shop the best in the city.
 
   At the start of the campaign, Kotorikh and Obazana have traveled far from their homes, and have just met at a town halfway between them, leading up to a long path to the mountain range.
-  There is one status in the campaign, “Energy.” Its states are as follows:
+  The GM tracks a condition called “Energy” throughout the campaign. Its states are as follows:
 
   - Rested (+1 to A for actions involving Muscle or Perception)
   - Neutral (no effect)
@@ -193,7 +193,7 @@
 
   - $L$: Gromanno has a Fitness of $2$, Nyrv has a Fitness of $5$, and Polthova is a professional athlete with a Fitness of $8$.
   - $A$: Gromanno is wearing his “Old running shoes [$+1$ to $A$ for running actions]” and the GM gives him an $A$ of $+1$ for this.
-    Nyrv has the property “Poor low-light vision” and can’t navigate well in the cave, and the GM gives her an $A$ of $-1$ for this.
+    Nyrv has the trait “Poor low-light vision” and can’t navigate well in the cave, and the GM gives her an $A$ of $-1$ for this.
     Polthova does not have any distinct character-based factors that would affect his $A$ for this action, and the GM gives him an $A$ of 0.
   - $R$: They all roll $3$dF.
     Gromanno’s player rolls a $0$ for him, the GM rolls a $+2$ for Nyrv, and Polthova’s player rolls a $-3$ for him.
@@ -232,11 +232,11 @@
   and that a Strength level of 3 is to be interpreted as “decent,” an odd group of pals is sitting around a table arm wrestling.
   One is a hobbit, one is a cyborg human with a mechanical left arm, and one is an ant bodybuilder.
 
-  - The hobbit, small by nature, has an unmodified Strength of $3$ (for the purposes of determining the XP cost of leveling up) and a property
+  - The hobbit, small by nature, has an unmodified Strength of $3$ (for the purposes of determining the XP cost of leveling up) and a trait
     “hobbit strength” that modifies his Strength by $-1$ (for the purposes of using Strength in an action); his $L$ is therefore represented as $3 - 1 = 2$.
-  - The cyborg human has an unmodified Strength of $3$, and a property “cyborg left arm” that modifies his Strength by $+2$ when using the arm in an action;
+  - The cyborg human has an unmodified Strength of $3$, and a trait “cyborg left arm” that modifies his Strength by $+2$ when using the arm in an action;
     his $L$ for Strength for actions using his left arm can be represented as $3 + 2 = 5$, and for actions not using his left arm would be represented as $3 + 0 = 3$.
-  - The ant, an avid athlete but several orders of magnitude smaller than its friends, has a property “bug strength” that modifies its Strength by $-50$.
+  - The ant, an avid athlete but several orders of magnitude smaller than its friends, has a trait “bug strength” that modifies its Strength by $-50$.
     Its $L$ is represented as $7 - 50 = -43$.
 
   The GM and players agree that $A$ for all characters is $0$ here, with no current situational factors that will aid or hold back any characters.
